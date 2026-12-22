@@ -1,14 +1,14 @@
-<!DOCTYPE html> 
-<html lang="es"> 
-<head> 
-<meta charset="UTF-8"> 
-<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-<title>Publications & CV</title> 
-<style> 
-body { 
-    margin: 0; /* Elimina márgenes por defecto */ 
-    font-family: Arial, sans-serif; /* Fuente de la página */ 
-} 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Publications & CV</title>
+<style>
+body {
+    margin: 0; /* Elimina márgenes por defecto */
+    font-family: Arial, sans-serif; /* Fuente de la página */
+}
 
 /* Sección superior con la imagen de fondo y el título */
 .header {
@@ -25,213 +25,221 @@ body {
     box-sizing: border-box; /* Incluye el padding en el tamaño del elemento */
 }
 
-.header h1 { 
-    font-family: 'Arial', sans-serif; /* Cambia la fuente a Arial */ 
-    font-size: 5em; /* Ajusta el tamaño del título */ 
-    color: black; /* Color del texto */ 
-    margin: -0.5cm 0 0 0; /* Sube el título medio centímetro */ 
-    font-weight: 300; /* Hace la fuente más delgada */ 
-    text-align: left; /* Alinea el texto a la izquierda */ 
-    padding-left: 3.5cm; 
-    background-color: transparent; /* Fondo transparente por defecto */ 
-} 
+.header h1 {
+    font-family: 'Arial', sans-serif; /* Cambia la fuente a Arial */
+    font-size: 5em; /* Ajusta el tamaño del título */
+    color: black; /* Color del texto */
+    margin: -0.5cm 0 0 0; /* Sube el título medio centímetro */
+    font-weight: 300; /* Hace la fuente más delgada */
+    text-align: left; /* Alinea el texto a la izquierda */
+    padding-left: 3.5cm;
+    background-color: transparent; /* Fondo transparente por defecto */
+}
 
-/* Estilos para la barra lateral */ 
-.sidebar { 
-    width: 200px; /* Ancho de la barra lateral */ 
-    height: 100vh; /* Altura completa de la ventana */ 
-    position: fixed; /* Fija la barra lateral en la parte izquierda */ 
-    top: 0; 
-    left: 0; 
-    background-color: rgba(0, 0, 0, 0.7); /* Fondo con opacidad */ 
-    padding-top: 20px; /* Espacio superior */ 
-    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5); /* Sombra */ 
-    z-index: 10; /* Asegura que la barra lateral esté por encima del contenido */ 
-} 
+/* Estilos para la barra lateral */
+.sidebar {
+    width: 200px; /* Ancho de la barra lateral */
+    height: 100vh; /* Altura completa de la ventana */
+    position: fixed; /* Fija la barra lateral en la parte izquierda */
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo con opacidad */
+    padding-top: 20px; /* Espacio superior */
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5); /* Sombra */
+    z-index: 10; /* Asegura que la barra lateral esté por encima del contenido */
+}
 
-/* Estilos para los elementos de la barra lateral */ 
-.sidebar ul { 
-    list-style: none; /* Elimina los puntos de lista */ 
-    padding: 0; 
-    margin: 0; 
-} 
+/* Estilos para los elementos de la barra lateral */
+.sidebar ul {
+    list-style: none; /* Elimina los puntos de lista */
+    padding: 0;
+    margin: 0;
+}
 
-.sidebar li { 
-    margin: 20px 0; /* Margen entre los elementos */ 
-} 
+.sidebar li {
+    margin: 20px 0; /* Margen entre los elementos */
+}
 
-.sidebar a { 
-    text-decoration: none; /* Elimina el subrayado */ 
-    color: white; /* Color del texto */ 
-    font-size: 1.2em; /* Tamaño del texto */ 
-    display: block; /* Hace que el enlace ocupe toda la anchura del contenedor */ 
-    padding: 10px; /* Añade espaciado alrededor del texto */ 
-    text-align: center; /* Centra el texto de las pestañas */ 
-} 
+.sidebar a {
+    text-decoration: none; /* Elimina el subrayado */
+    color: white; /* Color del texto */
+    font-size: 1.2em; /* Tamaño del texto */
+    display: block; /* Hace que el enlace ocupe toda la anchura del contenedor */
+    padding: 10px; /* Añade espaciado alrededor del texto */
+    text-align: center; /* Centra el texto de las pestañas */
+}
 
 /* MODIFICACIÓN: Contenedor de publicaciones centrado */
-.publications-container { 
+.publications-container {
     margin: 1.5cm auto; /* Centra el contenedor horizontalmente */
     padding: 1cm 2cm; /* Espaciado interno */
     max-width: 1200px; /* Ancho máximo del contenedor */
     /* Eliminado el margen izquierdo para centrar correctamente */
-} 
+}
 
-.publications-list { 
-    list-style: none; /* Elimina los puntos de lista */ 
-    padding: 0; 
+/* Título de cada sección (Proceedings, Preprints) */
+.section-title {
+    text-align: center; /* Centra el título, igual que las listas */
+    font-size: 2em; /* Tamaño del título de sección */
+    font-weight: 300; /* Mismo grosor que el título principal */
+    margin: 1.5cm 0 1cm 0; /* Espaciado respecto a las listas */
+}
+
+.publications-list {
+    list-style: none; /* Elimina los puntos de lista */
+    padding: 0;
     display: flex; /* Usamos flexbox para el listado */
     flex-direction: column; /* Dirección columna */
     align-items: center; /* Centra los elementos hijos */
-} 
+}
 
-.publications-item { 
-    display: flex; /* Utiliza flexbox para alinear imagen y texto */ 
-    align-items: center; /* Centra los elementos verticalmente */ 
-    margin-bottom: 30px; /* Espaciado entre publicaciones */ 
+.publications-item {
+    display: flex; /* Utiliza flexbox para alinear imagen y texto */
+    align-items: center; /* Centra los elementos verticalmente */
+    margin-bottom: 30px; /* Espaciado entre publicaciones */
     width: 100%; /* Ocupa todo el ancho disponible */
     max-width: 1000px; /* Ancho máximo para cada publicación */
-} 
+}
 
 /* MODIFICACIÓN: Alternancia izquierda/derecha preservada pero centrada */
-.publications-item:nth-child(odd) { 
-    flex-direction: row; /* Imagen a la izquierda */ 
+.publications-item:nth-child(odd) {
+    flex-direction: row; /* Imagen a la izquierda */
     justify-content: flex-start; /* Alinea a la izquierda dentro del contenedor centrado */
-} 
+}
 
-.publications-item:nth-child(even) { 
-    flex-direction: row-reverse; /* Imagen a la derecha */ 
+.publications-item:nth-child(even) {
+    flex-direction: row-reverse; /* Imagen a la derecha */
     justify-content: flex-start; /* Alinea a la izquierda (pero con row-reverse) */
-} 
+}
 
-.publications-item img { 
-    width: 260px; /* Tamaño de la imagen pequeña */ 
-    height: auto; /* Mantiene la proporción */ 
-    margin: 0 20px; /* Espaciado entre la imagen y el texto */ 
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Sombra para la imagen */ 
+.publications-item img {
+    width: 260px; /* Tamaño de la imagen pequeña */
+    height: auto; /* Mantiene la proporción */
+    margin: 0 20px; /* Espaciado entre la imagen y el texto */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Sombra para la imagen */
     flex-shrink: 0; /* Evita que la imagen se reduzca */
-} 
+}
 
-.publications-item p { 
-    margin: 0; 
-    font-size: 1.2em; /* Tamaño de la fuente */ 
+.publications-item p {
+    margin: 0;
+    font-size: 1.2em; /* Tamaño de la fuente */
     flex: 1; /* Permite que el texto ocupe el espacio restante */
-} 
+}
 
-/* Estilo del recuadro centrado */ 
-.curriculum-box { 
-    border: 2px solid #333; /* Borde del recuadro */ 
-    padding: 15px; /* Reduce el espaciado interno */ 
-    border-radius: 10px; /* Bordes redondeados */ 
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra para darle un poco de profundidad */ 
-    text-align: center; /* Centra el texto */ 
-    max-width: 100px; /* Ancho máximo del recuadro */ 
-    margin: 1.5cm auto; /* Centra el recuadro y añade margen superior */ 
-    background-color: #f9f9f9; /* Fondo del recuadro */ 
-} 
+/* Estilo del recuadro centrado */
+.curriculum-box {
+    border: 2px solid #333; /* Borde del recuadro */
+    padding: 15px; /* Reduce el espaciado interno */
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra para darle un poco de profundidad */
+    text-align: center; /* Centra el texto */
+    max-width: 100px; /* Ancho máximo del recuadro */
+    margin: 1.5cm auto; /* Centra el recuadro y añade margen superior */
+    background-color: #f9f9f9; /* Fondo del recuadro */
+}
 
-.curriculum-box a { 
-    text-decoration: none; /* Elimina el subrayado */ 
-    color: #333; /* Color del texto */ 
-    font-size: 1.5em; /* Tamaño de la fuente */ 
-    font-weight: bold; /* Negrita */ 
-} 
+.curriculum-box a {
+    text-decoration: none; /* Elimina el subrayado */
+    color: #333; /* Color del texto */
+    font-size: 1.5em; /* Tamaño de la fuente */
+    font-weight: bold; /* Negrita */
+}
 
-/* Estilos responsivos */ 
-@media (max-width: 768px) { 
-    /* Ajustes para la cabecera */ 
-    .header { 
-        height: 200px; /* Reduce la altura */ 
-        width: 100%; /* Ancho completo */ 
-        margin-left: 0; /* Sin margen izquierdo */ 
-        padding-left: 10px; /* Ajusta el padding izquierdo */ 
-        background-size: contain; /* Ajusta la imagen al contenedor sin desbordar */ 
-        justify-content: center; /* Centra el contenido en dispositivos móviles */ 
-    } 
+/* Estilos responsivos */
+@media (max-width: 768px) {
+    /* Ajustes para la cabecera */
+    .header {
+        height: 200px; /* Reduce la altura */
+        width: 100%; /* Ancho completo */
+        margin-left: 0; /* Sin margen izquierdo */
+        padding-left: 10px; /* Ajusta el padding izquierdo */
+        background-size: contain; /* Ajusta la imagen al contenedor sin desbordar */
+        justify-content: center; /* Centra el contenido en dispositivos móviles */
+    }
 
-    .header h1 { 
-        font-size: 2.5em; /* Tamaño de fuente más pequeño */ 
-        text-align: center; /* Centra el texto */ 
-        margin: 0; /* Elimina márgenes */ 
-        background-color: white; /* Fondo blanco para el título en dispositivos móviles */ 
-        width: 100%; /* Ancho completo del título */ 
-        padding: 10px 0; /* Añade padding alrededor del título */ 
-    } 
+    .header h1 {
+        font-size: 2.5em; /* Tamaño de fuente más pequeño */
+        text-align: center; /* Centra el texto */
+        margin: 0; /* Elimina márgenes */
+        background-color: white; /* Fondo blanco para el título en dispositivos móviles */
+        width: 100%; /* Ancho completo del título */
+        padding: 10px 0; /* Añade padding alrededor del título */
+    }
 
-    /* Ajustes para la barra lateral */ 
-    .sidebar { 
-        width: 100%; /* Ancho completo */ 
-        height: auto; /* Altura automática */ 
-        position: relative; /* Posición relativa */ 
-        display: flex; /* Flex para colocar enlaces horizontalmente */ 
-        flex-wrap: wrap; /* Permite que las pestañas se ajusten */ 
-        justify-content: space-around; /* Distribuye los enlaces */ 
-        padding: 10px; 
-        box-shadow: none; /* Elimina la sombra */ 
-    } 
+    /* Ajustes para la barra lateral */
+    .sidebar {
+        width: 100%; /* Ancho completo */
+        height: auto; /* Altura automática */
+        position: relative; /* Posición relativa */
+        display: flex; /* Flex para colocar enlaces horizontalmente */
+        flex-wrap: wrap; /* Permite que las pestañas se ajusten */
+        justify-content: space-around; /* Distribuye los enlaces */
+        padding: 10px;
+        box-shadow: none; /* Elimina la sombra */
+    }
 
-    .sidebar ul { 
-        flex-direction: row; 
-        flex-wrap: wrap; /* Permite que los elementos se ajusten a múltiples líneas */ 
-        justify-content: center; 
-        padding: 0; 
-    } 
+    .sidebar ul {
+        flex-direction: row;
+        flex-wrap: wrap; /* Permite que los elementos se ajusten a múltiples líneas */
+        justify-content: center;
+        padding: 0;
+    }
 
-    .sidebar li { 
-        flex: 1 1 50%; /* Permite que cada pestaña ocupe hasta el 50% del ancho */ 
-        margin: 5px 0; /* Ajusta el margen */ 
-    } 
+    .sidebar li {
+        flex: 1 1 50%; /* Permite que cada pestaña ocupe hasta el 50% del ancho */
+        margin: 5px 0; /* Ajusta el margen */
+    }
 
-    /* Ajustes para el contenedor de publicaciones */ 
-    .publications-container { 
-        padding: 1cm 1cm; /* Reduce el espaciado */ 
-        margin-left: 0; /* Elimina el margen izquierdo */ 
-    } 
+    /* Ajustes para el contenedor de publicaciones */
+    .publications-container {
+        padding: 1cm 1cm; /* Reduce el espaciado */
+        margin-left: 0; /* Elimina el margen izquierdo */
+    }
 
-    /* Publicaciones en columna en pantallas pequeñas */ 
-    .publications-item { 
-        flex-direction: column; /* Coloca imagen y texto en columna */ 
-        align-items: center; /* Centra los elementos */ 
-        text-align: center; /* Centra el texto */ 
-    } 
+    /* Publicaciones en columna en pantallas pequeñas */
+    .publications-item {
+        flex-direction: column; /* Coloca imagen y texto en columna */
+        align-items: center; /* Centra los elementos */
+        text-align: center; /* Centra el texto */
+    }
 
     .publications-item:nth-child(odd),
-    .publications-item:nth-child(even) { 
+    .publications-item:nth-child(even) {
         flex-direction: column; /* Fuerza columna en móviles */
         justify-content: center; /* Centra contenido */
     }
 
-    .publications-item img { 
-        margin: 0 0 15px 0; /* Ajusta el margen para la vista móvil */ 
-    } 
+    .publications-item img {
+        margin: 0 0 15px 0; /* Ajusta el margen para la vista móvil */
+    }
 
-    /* Ajustes para el recuadro centrado */ 
-    .curriculum-box { 
-        max-width: 80%; /* Ancho máximo del recuadro en pantallas pequeñas */ 
-        padding: 10px; /* Ajusta el espaciado interno */ 
-    } 
-} 
-</style> 
-</head> 
-<body> 
+    /* Ajustes para el recuadro centrado */
+    .curriculum-box {
+        max-width: 80%; /* Ancho máximo del recuadro en pantallas pequeñas */
+        padding: 10px; /* Ajusta el espaciado interno */
+    }
+}
+</style>
+</head>
+<body>
 
-<!-- Barra lateral --> 
-<div class="sidebar"> 
-    <ul> 
-        <li><a href="index.html">Home</a></li> 
-        <li><a href="about.html">About Me</a></li> 
-        <li><a href="publications.html">Publications & CV</a></li> 
-        <li><a href="teaching.html">Teaching & Advising</a></li> 
+<!-- Barra lateral -->
+<div class="sidebar">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="publications.html">Publications & CV</a></li>
+        <li><a href="teaching.html">Teaching & Advising</a></li>
         <li><a href="media.html">Math Visualization &amp; More</a></li>
-    </ul> 
-</div> 
+    </ul>
+</div>
 
-<!-- Sección superior con la imagen de fondo y el título --> 
-<div class="header"> 
-    <h1>Publications & CV</h1> 
-</div> 
+<!-- Sección superior con la imagen de fondo y el título -->
+<div class="header">
+    <h1>Publications & CV</h1>
+</div>
 
-<!-- Contenedor de publicaciones --> 
+<!-- Contenedor de publicaciones -->
 <ul class="publications-list">
 
     <li class="publications-item">
@@ -252,14 +260,14 @@ body {
         </a></p>
     </li>
 
-<li class="publications-item">
-    <img src="img/pub-hyperplane-section.png" alt="Hyperplane Sections">
-    <p><a href="https://doi.org/10.1007/s00454-026-00881-3" target="_blank">
-        3. On the Number of Vertices in Hyperplane Cross-Sections of Convex Polytopes.
-        Jesús A. De Loera, Gyivan López-Campos, Antonio J. Torres.
-        Discrete &amp; Computational Geometry (2026).
-    </a></p>
-</li>
+    <li class="publications-item">
+        <img src="img/pub-hyperplane-section.png" alt="Hyperplane Sections">
+        <p><a href="https://doi.org/10.1007/s00454-026-00881-3" target="_blank">
+            3. On the Number of Vertices in Hyperplane Cross-Sections of Convex Polytopes.
+            Jesús A. De Loera, Gyivan López-Campos, Antonio J. Torres.
+            Discrete &amp; Computational Geometry (2026).
+        </a></p>
+    </li>
 
     <li class="publications-item">
         <img src="img/pub-word-representable.png" alt="Word Representable Graphs">
@@ -269,6 +277,12 @@ body {
             2024. Discrete &amp; Computational Geometry.
         </a></p>
     </li>
+
+</ul>
+
+<!-- Proceedings -->
+<h2 class="section-title">Proceedings</h2>
+<ul class="publications-list">
 
     <li class="publications-item">
         <img src="img/pub-lattice-diameter.png" alt="Lattice Diameter Segments">
@@ -282,10 +296,25 @@ body {
 
 </ul>
 
-<!-- Recuadro de Curriculum --> 
-<div class="curriculum-box"> 
-    <a href="docs/cv.pdf" target="_blank">CV</a> 
-</div> 
+<!-- Preprints -->
+<h2 class="section-title">Preprints</h2>
+<ul class="publications-list">
 
-</body> 
+    <li class="publications-item">
+        <img src="img/proyeccion_radial3.png" alt="k-Crossing-Free Partition Graphs">
+        <p><a href="https://arxiv.org/abs/2612.34065" target="_blank">
+            6. On <em>k</em>-Crossing-Free Partition Graphs.
+            Sergio Gerardo Gómez-Galicia, Gerardo L. Maldonado, Deborah Oliveros, Antonio J. Torres.
+            2026. arXiv:2612.34065.
+        </a></p>
+    </li>
+
+</ul>
+
+<!-- Recuadro de Curriculum -->
+<div class="curriculum-box">
+    <a href="docs/cv.pdf" target="_blank">CV</a>
+</div>
+
+</body>
 </html>
